@@ -208,3 +208,4 @@ Resumo do que o arquivo [`firestore.rules`](firestore.rules) garante:
 - **APK:** [Release v1.0](https://github.com/debsfraga/portaria-techinova/releases/tag/v1.0), para Android 13 ou mais novo 
 - **Vídeo de demonstração:** [assistir no YouTube](https://youtu.be/qB3GGlsOK5Q)
 - **Apresentação:** [slides em PDF](docs/slides.pdf)
+- **Checklist CORE:** [checklist-core.docx](docs/checklist-core.docx)
