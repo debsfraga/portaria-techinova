@@ -205,6 +205,6 @@ Resumo do que o arquivo [`firestore.rules`](firestore.rules) garante:
 
 ## Entrega
 
-- APK de debug: aba **Releases**
-- Vídeo da demonstração: _link não listado_
-- Slides em PDF: _link_
+- **APK:** [Release v1.0](https://github.com/debsfraga/portaria-techinova/releases/tag/v1.0), para Android 13 ou mais novo 
+- **Vídeo de demonstração:** [assistir no YouTube](https://youtu.be/qB3GGlsOK5Q)
+- **Apresentação:** [slides em PDF](docs/slides.pdf)
